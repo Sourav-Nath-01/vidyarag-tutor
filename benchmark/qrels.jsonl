@@ -2619,3 +2619,646 @@
 {"qid": "dsa_n01", "segment_id": "ml-lec006-c3-048", "video_id": "8PJ24SrQqy8", "grade": 0, "why": "Irrelevant to subarray sum", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
 {"qid": "dsa_n01", "segment_id": "ml-lec026-c3-017", "video_id": "WLhvjpoCPiY", "grade": 0, "why": "Irrelevant to subarray sum", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
 {"qid": "dsa_n01", "segment_id": "daa-lec042-c3-022", "video_id": "yhPjST1w0mk", "grade": 0, "why": "Irrelevant to subarray sum", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "dsa-lec025-c3-001", "video_id": "sqmwLSkxiN4", "grade": 2, "why": "Explains BFS bipartite check directly", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "dsa-lec024-c3-056", "video_id": "17XkfGAq-S4", "grade": 1, "why": "Mentions bipartiteness but no method details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "dsa-lec025-c3-014", "video_id": "sqmwLSkxiN4", "grade": 1, "why": "References BFS pseudo‑code, partial explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec022-c3-002", "video_id": "Ia6AgDENsf0", "grade": 0, "why": "About connectivity, not bipartite check", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec020-c3-015", "video_id": "ahXszIXr1NE", "grade": 0, "why": "General BFS complexity, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "dsa-lec037-c3-029", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Discusses MST cycles, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec021-c3-020", "video_id": "0n4UtSm5HtE", "grade": 0, "why": "DFS cycle detection, not bipartite", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec053-c3-002", "video_id": "AhIzCq83c7Q", "grade": 0, "why": "Defines bipartite matching, not BFS check", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec020-c3-003", "video_id": "ahXszIXr1NE", "grade": 0, "why": "General BFS traversal, no bipartite info", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec022-c3-021", "video_id": "Ia6AgDENsf0", "grade": 0, "why": "Articulation points, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n02", "segment_id": "daa-lec020-c3-014", "video_id": "ahXszIXr1NE", "grade": 1, "why": "Describes BFS basics, not bipartite check", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec026-c3-044", "video_id": "VLbJb7U-2-I", "grade": 1, "why": "mentions concept but unclear definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec027-c3-034", "video_id": "Qh8ykMXMZdk", "grade": 1, "why": "states algorithm existence, no definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec022-c3-021", "video_id": "Ia6AgDENsf0", "grade": 2, "why": "explains definition and DFS method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cv-lec074-c3-016", "video_id": "bMLSnaDSGoQ", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cv-lec058-c3-041", "video_id": "NIHsmZXiFAE", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cv-lec038-c3-042", "video_id": "jCF-ty6x2wc", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec008-c3-013", "video_id": "-4fH6uRskvU", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cv-lec041-c3-047", "video_id": "54HnQ3cvW58", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec027-c3-033", "video_id": "Qh8ykMXMZdk", "grade": 1, "why": "notes linear-time find, no definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec023-c3-009", "video_id": "35erxnqR-iA", "grade": 0, "why": "off-topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec028-c3-002", "video_id": "rSEc5sIlwSA", "grade": 0, "why": "Irrelevant content about trees", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec037-c3-029", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Discusses cycles, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec052-c3-009", "video_id": "yxHDqjT6OQw", "grade": 0, "why": "About flow networks", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cn-lec027-c3-008", "video_id": "aP346youQOk", "grade": 0, "why": "Network routing, no articulation point", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec021-c3-020", "video_id": "0n4UtSm5HtE", "grade": 0, "why": "DFS traversal, no articulation point definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec018-c3-015", "video_id": "mi2Fd0W8TaM", "grade": 0, "why": "Graph basics, no articulation point", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec026-c3-037", "video_id": "VLbJb7U-2-I", "grade": 2, "why": "Defines and explains articulation point", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec008-c3-009", "video_id": "-4fH6uRskvU", "grade": 0, "why": "Unrelated invariant discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "cv-lec058-c3-013", "video_id": "NIHsmZXiFAE", "grade": 0, "why": "Geometric transforms, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec023-c3-008", "video_id": "_9a95v2shgQ", "grade": 0, "why": "Topological sort, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec023-c3-073", "video_id": "35erxnqR-iA", "grade": 0, "why": "No articulation point content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "daa-lec052-c3-014", "video_id": "yxHDqjT6OQw", "grade": 0, "why": "Irrelevant to articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "ml-lec041-c3-024", "video_id": "CwjLMV52tzI", "grade": 0, "why": "Discusses clustering, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec037-c3-030", "video_id": "koWCnj0i3U0", "grade": 0, "why": "About MST cycles, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec032-c3-036", "video_id": "U1TNSN2zG64", "grade": 0, "why": "About disjoint sets, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "dsa-lec023-c3-006", "video_id": "35erxnqR-iA", "grade": 0, "why": "General graph components, not articulation points", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n03", "segment_id": "ml-lec020-c3-050", "video_id": "480a_2jRdK0", "grade": 0, "why": "Bayesian networks, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "os-lec024-c3-009", "video_id": "MkJfuI5_hjc", "grade": 2, "why": "states self‑balancing property directly", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec019-c3-044", "video_id": "BtfXTpSH9b4", "grade": 2, "why": "explains black‑height and color fixing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec015-c3-034", "video_id": "70Jeaq_3PLk", "grade": 2, "why": "mentions rotation to restore balance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec018-c3-070", "video_id": "sMyX32TXrOI", "grade": 2, "why": "describes violations and transformations for balance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "daa-lec039-c3-002", "video_id": "Awkkz8UytZE", "grade": 1, "why": "talks about balanced height but not how achieved", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec019-c3-024", "video_id": "BtfXTpSH9b4", "grade": 2, "why": "details recoloring to keep black height equal", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec017-c3-074", "video_id": "5KqcNYLrB6U", "grade": 2, "why": "covers rotations and red‑black properties for balance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec020-c3-001", "video_id": "WMCiRiZtXKk", "grade": 1, "why": "notes overall log n but lacks mechanism", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec018-c3-002", "video_id": "sMyX32TXrOI", "grade": 2, "why": "refers to rotations as balancing method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec019-c3-017", "video_id": "BtfXTpSH9b4", "grade": 2, "why": "describes color‑balance correction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "daa-lec039-c3-006", "video_id": "Awkkz8UytZE", "grade": 1, "why": "Mentions rebalancing but not RB specifics", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n04", "segment_id": "dsa-lec019-c3-001", "video_id": "BtfXTpSH9b4", "grade": 0, "why": "Only names RB tree, no balance explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec029-c3-007", "video_id": "ZJn-V8arxqA", "grade": 2, "why": "Explains heapification linear-time build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec037-c3-038", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Mentions heap but not linear build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec035-c3-001", "video_id": "51pyj1NWEqI", "grade": 2, "why": "States bottom‑up O(n) heap construction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec028-c3-041", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Discusses heap ops, no linear build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec035-c3-051", "video_id": "HsrODlTYgrM", "grade": 0, "why": "Uses heap for min finding, not building", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec038-c3-004", "video_id": "esvCwpyPh90", "grade": 0, "why": "Talks about scanning heap, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec039-c3-055", "video_id": "e3io__gCQt0", "grade": 0, "why": "References Fibonacci heaps, not linear build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec030-c3-069", "video_id": "3RLs2i4uvM8", "grade": 0, "why": "Describes array storage, not construction method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec036-c3-074", "video_id": "H2Oao3WPZRQ", "grade": 0, "why": "Mentions min‑heap for edges, not building", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec029-c3-069", "video_id": "ZJn-V8arxqA", "grade": 2, "why": "Reiterates heapification linear-time build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec038-c3-009", "video_id": "esvCwpyPh90", "grade": 0, "why": "Discusses insert/delete, not building", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec028-c3-040", "video_id": "wCTxZiYrxa0", "grade": 1, "why": "Mentions heap height, not linear build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec042-c3-023", "video_id": "yhPjST1w0mk", "grade": 0, "why": "About Huffman, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec039-c3-057", "video_id": "e3io__gCQt0", "grade": 0, "why": "Sorting time, not heap construction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec030-c3-008", "video_id": "3RLs2i4uvM8", "grade": 0, "why": "Extract-min, not building", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec030-c3-011", "video_id": "b2-vAkasvD0", "grade": 0, "why": "Kruskal context", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec029-c3-066", "video_id": "ZJn-V8arxqA", "grade": 2, "why": "Explicitly mentions O(n) heap build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec035-c3-013", "video_id": "51pyj1NWEqI", "grade": 1, "why": "Mentions building heap, no linear method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec030-c3-003", "video_id": "3RLs2i4uvM8", "grade": 0, "why": "Heapsort build, not linear time", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec028-c3-033", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Array storage, not construction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "daa-lec038-c3-005", "video_id": "esvCwpyPh90", "grade": 0, "why": "Irrelevant to linear-time heap construction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec028-c3-035", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Describes operations, not building heap linearly", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec030-c3-005", "video_id": "3RLs2i4uvM8", "grade": 0, "why": "Mentions optimal heap, no build method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n05", "segment_id": "dsa-lec027-c3-053", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "General heap info, not linear-time build", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec010-c3-002", "video_id": "3XCGzrCxVkw", "grade": 0, "why": "Discusses searching vs ordering, not k-th element", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec011-c3-005", "video_id": "1nAgMQSc-4Q", "grade": 0, "why": "Describes selection sort, not selection without sorting", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec033-c3-035", "video_id": "YERPkd8msNU", "grade": 2, "why": "Directly addresses i-th smallest element problem", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec040-c3-038", "video_id": "X5PkWyvHVEk", "grade": 0, "why": "Mentions counting sort, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec039-c3-073", "video_id": "e3io__gCQt0", "grade": 0, "why": "Talks about sorting small integers", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec006-c3-007", "video_id": "Q0pWMzPAdYM", "grade": 1, "why": "Linear scan for a value, loosely related", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec016-c3-005", "video_id": "N8lzcGiQo9A", "grade": 0, "why": "Quicksort analysis, not selection", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec038-c3-011", "video_id": "esvCwpyPh90", "grade": 0, "why": "BST min/delete, not k-th smallest", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec010-c3-012", "video_id": "Is90CqhJXyo", "grade": 0, "why": "Range minima, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec002-c3-068", "video_id": "5Toj_aTmjLE", "grade": 1, "why": "Queries faster than n log n, vaguely related", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec016-c3-007", "video_id": "N8lzcGiQo9A", "grade": 0, "why": "Irrelevant to k‑th element", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec002-c3-007", "video_id": "5Toj_aTmjLE", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec034-c3-001", "video_id": "Wko5VfHnFQo", "grade": 1, "why": "Mentions i‑th statistic concept", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec015-c3-009", "video_id": "RajaRfMJF4I", "grade": 0, "why": "Quicksort details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec037-c3-003", "video_id": "6UBDkbVhJck", "grade": 0, "why": "Closest‑pair problem", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec012-c3-008", "video_id": "_EV6xAXf5FA", "grade": 0, "why": "Insertion sort", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec011-c3-004", "video_id": "1nAgMQSc-4Q", "grade": 0, "why": "Selection sort", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec033-c3-037", "video_id": "YERPkd8msNU", "grade": 1, "why": "References i‑th smallest via sorting only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec040-c3-057", "video_id": "X5PkWyvHVEk", "grade": 0, "why": "Counting/radix sort", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec010-c3-005", "video_id": "3XCGzrCxVkw", "grade": 0, "why": "Binary search", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec013-c3-006", "video_id": "2UP-XMgOyNw", "grade": 0, "why": "Describes merge sort, not k‑th element", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec002-c3-075", "video_id": "5Toj_aTmjLE", "grade": 1, "why": "Mentions sorting may be disallowed, loosely related", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec015-c3-003", "video_id": "RajaRfMJF4I", "grade": 0, "why": "Discusses quicksort, no k‑th element method", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec021-c3-051", "video_id": "AfnCJFfs9gg", "grade": 0, "why": "About inversion counting, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec012-c3-005", "video_id": "_EV6xAXf5FA", "grade": 0, "why": "Explains insertion sort only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "daa-lec017-c3-006", "video_id": "owtilSaeNT4", "grade": 0, "why": "Focuses on merge stability", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dsa_n06", "segment_id": "dsa-lec020-c3-020", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Covers majority scan, not k‑th element", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec003-c3-074", "video_id": "dYMCwxgl3vk", "grade": 2, "why": "Defines inductive bias and types", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec005-c3-047", "video_id": "uFydF-g-AJs", "grade": 2, "why": "Gives definition of bias in learning algorithm", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec036-c3-030", "video_id": "8hJ9V9-f2J8", "grade": 2, "why": "Explains restriction and preference bias definitions", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec009-c3-046", "video_id": "y6SpA2Wuyt8", "grade": 1, "why": "Mentions bias to restrict hypothesis space", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec009-c3-045", "video_id": "y6SpA2Wuyt8", "grade": 1, "why": "References bias in context of overfitting", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec004-c3-021", "video_id": "nYCAH8b5AQ0", "grade": 1, "why": "Describes representation and search bias", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec003-c3-001", "video_id": "dYMCwxgl3vk", "grade": 0, "why": "Only introductory mention, no definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n01", "segment_id": "ml-lec039-c3-024", "video_id": "nelJ3svz0_o", "grade": 1, "why": "Relates bias to model flexibility", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "ml-lec015-c3-048", "video_id": "RVJV8VGa1ZY", "grade": 2, "why": "Explains item-based CF prediction", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "ml-lec015-c3-041", "video_id": "RVJV8VGa1ZY", "grade": 2, "why": "Describes item similarity computation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "cv-lec037-c3-018", "video_id": "bTqHcPrGiPY", "grade": 0, "why": "Irrelevant vision filtering", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "ml-lec041-c3-024", "video_id": "CwjLMV52tzI", "grade": 0, "why": "Graph clustering unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "dbms-lec039-c3-022", "video_id": "kqO4nxPkjKw", "grade": 0, "why": "Database recovery unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "cv-lec036-c3-018", "video_id": "zRmPhGofs3A", "grade": 0, "why": "Image filtering unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "cv-lec033-c3-008", "video_id": "jiVpNMowddA", "grade": 0, "why": "Image de‑blurring unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "ml-lec015-c3-001", "video_id": "RVJV8VGa1ZY", "grade": 1, "why": "General overview of recommender systems", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "cv-lec033-c3-007", "video_id": "jiVpNMowddA", "grade": 0, "why": "Noise filtering unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n02", "segment_id": "cv-lec003-c3-004", "video_id": "7SHGU_z1324", "grade": 0, "why": "Deep learning edges unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec027-c3-037", "video_id": "GcCG0PPV6cg", "grade": 1, "why": "Mentions choosing kernel, not the trick", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec029-c3-011", "video_id": "w781X47Esj8", "grade": 1, "why": "Describes kernel use, lacks trick definition", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec028-c3-001", "video_id": "Z0CtYBPR5sA", "grade": 1, "why": "References kernel-friendly dual, no explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec025-c3-019", "video_id": "YOsrYl1JRrc", "grade": 1, "why": "Dot product discussion, indirect kernel link", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec024-c3-057", "video_id": "gidJbK1gXmA", "grade": 0, "why": "No kernel content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec026-c3-031", "video_id": "WLhvjpoCPiY", "grade": 0, "why": "Focuses on noisy SVM, no kernel", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec024-c3-002", "video_id": "gidJbK1gXmA", "grade": 1, "why": "Mentions kernel functions, not the trick", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec027-c3-015", "video_id": "GcCG0PPV6cg", "grade": 2, "why": "Explicitly defines kernel trick", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec024-c3-053", "video_id": "gidJbK1gXmA", "grade": 0, "why": "Optimization focus, no kernel", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec025-c3-002", "video_id": "YOsrYl1JRrc", "grade": 0, "why": "Dual formulation without kernel", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec029-c3-009", "video_id": "w781X47Esj8", "grade": 1, "why": "Mentions kernels but no trick explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec026-c3-007", "video_id": "WLhvjpoCPiY", "grade": 1, "why": "Discusses non-linear separation, related but no kernel trick", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n03", "segment_id": "ml-lec003-c3-074", "video_id": "dYMCwxgl3vk", "grade": 0, "why": "Irrelevant to kernel trick", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec026-c3-023", "video_id": "WLhvjpoCPiY", "grade": 2, "why": "Explains slack variables for soft margin", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec027-c3-002", "video_id": "GcCG0PPV6cg", "grade": 2, "why": "Mentions soft margin and slack variables", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec024-c3-050", "video_id": "gidJbK1gXmA", "grade": 1, "why": "Discusses margin but not slack", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec025-c3-019", "video_id": "YOsrYl1JRrc", "grade": 1, "why": "Covers SVM formulation, marginally related", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec029-c3-012", "video_id": "w781X47Esj8", "grade": 0, "why": "Focuses on kernels, no slack", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec029-c3-009", "video_id": "w781X47Esj8", "grade": 0, "why": "Kernel code, no slack", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec028-c3-001", "video_id": "Z0CtYBPR5sA", "grade": 0, "why": "Dual solution, no slack mention", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec022-c3-028", "video_id": "3m7UJKxU-T8", "grade": 0, "why": "Unrelated probability content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec029-c3-011", "video_id": "w781X47Esj8", "grade": 0, "why": "Kernel discussion, no slack", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec024-c3-044", "video_id": "gidJbK1gXmA", "grade": 0, "why": "Geometric margin only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec025-c3-002", "video_id": "YOsrYl1JRrc", "grade": 1, "why": "mentions SVM formulation but no slack", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec003-c3-074", "video_id": "dYMCwxgl3vk", "grade": 0, "why": "about bias, not SVM", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "daa-lec041-c3-006", "video_id": "z2OXv1qaSFE", "grade": 0, "why": "different algorithm topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n04", "segment_id": "ml-lec024-c3-016", "video_id": "gidJbK1gXmA", "grade": 1, "why": "discusses margin, no slack variables", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "ml-lec039-c3-028", "video_id": "nelJ3svz0_o", "grade": 2, "why": "states combining lowers variance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec068-c3-006", "video_id": "qlNDzNjR3eA", "grade": 2, "why": "explains error independence reduces MSE", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "ml-lec040-c3-008", "video_id": "MRD67WgWonA", "grade": 1, "why": "mentions high variance learners combined", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "ml-lec039-c3-026", "video_id": "nelJ3svz0_o", "grade": 1, "why": "notes goal to reduce variance but not how", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec068-c3-003", "video_id": "qlNDzNjR3eA", "grade": 1, "why": "describes bagging process, not variance effect", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "ml-lec040-c3-002", "video_id": "MRD67WgWonA", "grade": 1, "why": "mentions high variance learners needed", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec069-c3-002", "video_id": "qfsacbIe9AI", "grade": 0, "why": "focuses on training cost, not variance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec058-c3-002", "video_id": "Y0m136XU65o", "grade": 0, "why": "about bias‑variance tradeoff, not bagging", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "ml-lec014-c3-022", "video_id": "FwbXHY8KCUw", "grade": 0, "why": "about PCA, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec068-c3-007", "video_id": "qlNDzNjR3eA", "grade": 2, "why": "shows independent errors cut variance by 1/K", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n05", "segment_id": "dl-lec073-c3-018", "video_id": "1pgahpCZeF0", "grade": 0, "why": "Irrelevant to bagging variance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec043-c3-016", "video_id": "NCsHRMkDRE4", "grade": 1, "why": "mentions single link only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec044-c3-033", "video_id": "qs7vES46Rq8", "grade": 2, "why": "compares single and complete link", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec042-c3-013", "video_id": "qg_M37WGKG8", "grade": 0, "why": "about K‑means sum of squares", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec041-c3-018", "video_id": "CwjLMV52tzI", "grade": 0, "why": "general clustering overview", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec043-c3-004", "video_id": "NCsHRMkDRE4", "grade": 0, "why": "describes agglomerative process only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec005-c3-016", "video_id": "uFydF-g-AJs", "grade": 0, "why": "unrelated image clustering", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec042-c3-033", "video_id": "qg_M37WGKG8", "grade": 0, "why": "model‑based clustering description", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "cv-lec004-c3-010", "video_id": "_xlPPLjbNBA", "grade": 0, "why": "deep learning discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec044-c3-031", "video_id": "qs7vES46Rq8", "grade": 1, "why": "defines complete linkage only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec043-c3-017", "video_id": "NCsHRMkDRE4", "grade": 2, "why": "direct single vs complete comparison", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "ml-lec041-c3-021", "video_id": "CwjLMV52tzI", "grade": 1, "why": "Mentions hierarchical clustering but no linkage details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "dsa-lec022-c3-060", "video_id": "pcXxSM7caDI", "grade": 0, "why": "Irrelevant graph theory content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "cn-lec038-c3-008", "video_id": "n9VmkVnc0rI", "grade": 0, "why": "About routing, not clustering", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n06", "segment_id": "cv-lec084-c3-047", "video_id": "XaavgfFP-O4", "grade": 0, "why": "Discusses GMM clustering, not linkage", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec038-c3-002", "video_id": "PVhhLKodQ7c", "grade": 1, "why": "Mentions finite but focuses on infinite", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec037-c3-004", "video_id": "nm4dYYP-SJs", "grade": 2, "why": "Explains finite sample complexity formula", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec036-c3-054", "video_id": "8hJ9V9-f2J8", "grade": 2, "why": "Gives bound for finite hypothesis spaces", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec013-c3-025", "video_id": "KTzXVnRlnw4", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec003-c3-035", "video_id": "dYMCwxgl3vk", "grade": 0, "why": "Defines hypothesis space only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "dsa-lec033-c3-022", "video_id": "YERPkd8msNU", "grade": 0, "why": "Unrelated algorithm topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec037-c3-006", "video_id": "nm4dYYP-SJs", "grade": 2, "why": "Derives finite sample complexity bound", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec004-c3-021", "video_id": "nYCAH8b5AQ0", "grade": 0, "why": "Discusses bias, not sample complexity", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec038-c3-003", "video_id": "PVhhLKodQ7c", "grade": 0, "why": "Focuses on infinite VC dimension", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec037-c3-008", "video_id": "nm4dYYP-SJs", "grade": 2, "why": "Details finite sample complexity cases", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "ml_n07", "segment_id": "ml-lec003-c3-054", "video_id": "dYMCwxgl3vk", "grade": 1, "why": "Mentions hypothesis space size, not sample complexity answer", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec019-c3-004", "video_id": "TgIIOp3l1DQ", "grade": 1, "why": "Describes when context switch occurs", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec017-c3-018", "video_id": "1M5qXXlap0U", "grade": 0, "why": "Focuses on keyboard interrupt", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec013-c3-015", "video_id": "g_kLI2pkNC4", "grade": 1, "why": "Mentions trap frame used after context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec027-c3-001", "video_id": "UuSswiH7jpE", "grade": 1, "why": "Discusses disabling interrupts affecting context switches", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec011-c3-007", "video_id": "2OobPx246zg", "grade": 0, "why": "About segment descriptors", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec020-c3-029", "video_id": "4hCih9eLc7M", "grade": 0, "why": "Talks about time slice overhead", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec031-c3-008", "video_id": "I-xQpuZ_UFM", "grade": 0, "why": "Unrelated producer-consumer", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec018-c3-005", "video_id": "Oo1xvseldwU", "grade": 0, "why": "System calls via software interrupt", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec024-c3-006", "video_id": "MkJfuI5_hjc", "grade": 0, "why": "CFS scheduling details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec016-c3-005", "video_id": "xRaApI85Zqo", "grade": 0, "why": "General hardware interrupt explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec031-c3-007", "video_id": "I-xQpuZ_UFM", "grade": 0, "why": "Irrelevant to xv6 context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec012-c3-008", "video_id": "JaW0kBhAFh8", "grade": 0, "why": "Boot loader details, not context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec027-c3-010", "video_id": "UuSswiH7jpE", "grade": 0, "why": "Critical section example, no xv6", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec021-c3-017", "video_id": "fJEVP91dXaE", "grade": 0, "why": "Scheduling trick, not xv6 switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec019-c3-005", "video_id": "TgIIOp3l1DQ", "grade": 1, "why": "Describes generic context switch process", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec027-c3-002", "video_id": "UuSswiH7jpE", "grade": 0, "why": "Interrupt disabling, not xv6 switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec013-c3-014", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Ready state overview, not xv6 switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec011-c3-002", "video_id": "2OobPx246zg", "grade": 0, "why": "Memory management, not context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec015-c3-002", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "System calls, not context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec012-c3-009", "video_id": "JaW0kBhAFh8", "grade": 0, "why": "Boot loader again, not context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n01", "segment_id": "os-lec014-c3-015", "video_id": "a2LQbb82EZM", "grade": 0, "why": "Irrelevant to context switch", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec009-c3-009", "video_id": "hhKRbc1QAjs", "grade": 2, "why": "Explains 2‑level page table translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec010-c3-012", "video_id": "GoI8xYCESiw", "grade": 1, "why": "Mentions paging unit converting linear to physical", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "coa-lec032-c3-028", "video_id": "qYlHPL_FFrg", "grade": 0, "why": "Focuses on cache, not MMU translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec011-c3-003", "video_id": "2OobPx246zg", "grade": 2, "why": "Describes segmentation then paging translation flow", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec025-c3-002", "video_id": "fYv_sLu-1uE", "grade": 1, "why": "Notes MMU uses page tables to map addresses", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec052-c3-008", "video_id": "JkqgkN_j6Lo", "grade": 0, "why": "Network ARP, unrelated to memory translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec050-c3-020", "video_id": "GmrbL1-7qyU", "grade": 0, "why": "Ethernet addressing, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec030-c3-006", "video_id": "_MZbwHyE0Ck", "grade": 0, "why": "NAT discussion, not MMU", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "coa-lec044-c3-021", "video_id": "ylqyKTOckxk", "grade": 0, "why": "Memory vs I/O decoding, not address translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "coa-lec030-c3-018", "video_id": "x5SJwDk5Qwc", "grade": 0, "why": "Cache tag mapping, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec009-c3-004", "video_id": "hhKRbc1QAjs", "grade": 2, "why": "Explains MMU converting virtual to physical", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec011-c3-022", "video_id": "2OobPx246zg", "grade": 1, "why": "Mentions page tables and CR3 for address mapping", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec013-c3-003", "video_id": "g_kLI2pkNC4", "grade": 2, "why": "Describes page table mapping virtual blocks to frames", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec053-c3-004", "video_id": "8LeqAH_ppsA", "grade": 0, "why": "Network addressing unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec009-c3-014", "video_id": "hhKRbc1QAjs", "grade": 2, "why": "Details steps of virtual-to-physical conversion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec025-c3-003", "video_id": "fYv_sLu-1uE", "grade": 0, "why": "Focuses on process isolation, not translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec050-c3-019", "video_id": "GmrbL1-7qyU", "grade": 0, "why": "Discusses Ethernet MAC addresses", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "cn-lec030-c3-008", "video_id": "_MZbwHyE0Ck", "grade": 0, "why": "About NAT, not MMU translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n02", "segment_id": "os-lec015-c3-021", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "Mentions virtual address in ELF, not translation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec023-c3-021", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Only mentions timeslice, not CFS selection", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec020-c3-002", "video_id": "4hCih9eLc7M", "grade": 1, "why": "General scheduler choice, no CFS detail", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec024-c3-006", "video_id": "MkJfuI5_hjc", "grade": 2, "why": "Explains CFS picks lowest vruntime", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec019-c3-010", "video_id": "TgIIOp3l1DQ", "grade": 0, "why": "Describes context switch, not selection criteria", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec013-c3-014", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "General ready queue scanning, not CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "cn-lec026-c3-035", "video_id": "JExfKvUgrtI", "grade": 0, "why": "Irrelevant network lecture", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec021-c3-003", "video_id": "fJEVP91dXaE", "grade": 0, "why": "Priority scheduling, not CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "daa-lec033-c3-002", "video_id": "ImSRt7LxQnY", "grade": 0, "why": "Generic job scheduler, no CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec015-c3-011", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "System call discussion, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec023-c3-005", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Historical overview, no selection mechanism", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec024-c3-011", "video_id": "MkJfuI5_hjc", "grade": 2, "why": "Describes leftmost node selection in CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec014-c3-006", "video_id": "a2LQbb82EZM", "grade": 0, "why": "About ready queue, not CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec021-c3-010", "video_id": "fJEVP91dXaE", "grade": 0, "why": "Discusses priority types, not CFS selection", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec022-c3-002", "video_id": "4FO7WlYOBP4", "grade": 0, "why": "Multi‑processor scheduling, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec017-c3-017", "video_id": "1M5qXXlap0U", "grade": 0, "why": "Interrupt handling, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec024-c3-007", "video_id": "MkJfuI5_hjc", "grade": 2, "why": "Explains CFS uses red‑black tree leftmost node", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec023-c3-007", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Describes O(1) scheduler, not CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec021-c3-013", "video_id": "fJEVP91dXaE", "grade": 0, "why": "Multilevel queues, not CFS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n03", "segment_id": "os-lec015-c3-010", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "Exit system call, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec027-c3-009", "video_id": "UuSswiH7jpE", "grade": 1, "why": "Mentions mutual exclusion solution, not Peterson", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec046-c3-009", "video_id": "xdA41xLxwuM", "grade": 0, "why": "Irrelevant algorithm topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "dsa-lec015-c3-036", "video_id": "70Jeaq_3PLk", "grade": 0, "why": "Irrelevant data structures", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec028-c3-001", "video_id": "3pUScfud9Sg", "grade": 1, "why": "References Peterson but no explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec055-c3-014", "video_id": "iBX_3wLreWc", "grade": 0, "why": "Unrelated NP discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec043-c3-012", "video_id": "EF953Vafi5c", "grade": 0, "why": "Unrelated DP discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec047-c3-012", "video_id": "3KMX8tBToLA", "grade": 0, "why": "Unrelated edit distance", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "dsa-lec027-c3-031", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "Unrelated graph algorithm", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec054-c3-019", "video_id": "btytfRFySg0", "grade": 0, "why": "Unrelated vertex cover", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "dsa-lec014-c3-037", "video_id": "6ND38xGwjlE", "grade": 0, "why": "Unrelated BST discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec026-c3-009", "video_id": "qKPCfuZAAEc", "grade": 1, "why": "Describes CS requirements, not Peterson solution", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec030-c3-007", "video_id": "yxVeUSkGeao", "grade": 0, "why": "Discusses thundering herd, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec027-c3-019", "video_id": "UuSswiH7jpE", "grade": 2, "why": "Explains Peterson's solution directly", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec053-c3-007", "video_id": "AhIzCq83c7Q", "grade": 0, "why": "About reductions, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "daa-lec046-c3-023", "video_id": "xdA41xLxwuM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "dsa-lec033-c3-039", "video_id": "YERPkd8msNU", "grade": 0, "why": "Unrelated algorithm topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "dsa-lec015-c3-031", "video_id": "70Jeaq_3PLk", "grade": 0, "why": "Unrelated data structure topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec032-c3-009", "video_id": "dOVdsd31WNg", "grade": 0, "why": "Dining philosophers, not Peterson", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec030-c3-009", "video_id": "yxVeUSkGeao", "grade": 0, "why": "Priority inversion, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec029-c3-001", "video_id": "_RJILvSGqYY", "grade": 0, "why": "Hardware locks, not Peterson", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n04", "segment_id": "os-lec036-c3-008", "video_id": "UKD0QC_nTkY", "grade": 0, "why": "Irrelevant to Peterson solution", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec030-c3-002", "video_id": "yxVeUSkGeao", "grade": 2, "why": "Explains exchange loop core of test‑and‑set", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec029-c3-011", "video_id": "_RJILvSGqYY", "grade": 1, "why": "Mentions exchange instruction but not lock operation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec033-c3-025", "video_id": "UczJ7misUEk", "grade": 0, "why": "About deadlocks, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dbms-lec038-c3-007", "video_id": "IQ01axFqz6U", "grade": 0, "why": "Database locks, not test‑and‑set", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dsa-lec015-c3-034", "video_id": "70Jeaq_3PLk", "grade": 0, "why": "BST balancing, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec034-c3-008", "video_id": "8ZS7xzWPo5A", "grade": 0, "why": "Banker algorithm, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dsa-lec019-c3-060", "video_id": "BtfXTpSH9b4", "grade": 0, "why": "Red‑black tree details, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "coa-lec049-c3-014", "video_id": "iA4fJCWq87U", "grade": 0, "why": "DMA row/column example, not lock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dsa-lec018-c3-072", "video_id": "sMyX32TXrOI", "grade": 0, "why": "Red‑black tree rotations, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "coa-lec018-c3-005", "video_id": "W-iffaNt4VY", "grade": 0, "why": "Control signals, not spinlock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec029-c3-006", "video_id": "_RJILvSGqYY", "grade": 2, "why": "Explains test-and-set spinlock operation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec031-c3-010", "video_id": "I-xQpuZ_UFM", "grade": 0, "why": "Only mentions semaphores", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dl-lec068-c3-004", "video_id": "qlNDzNjR3eA", "grade": 0, "why": "About bagging, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "coa-lec040-c3-010", "video_id": "HZXQUIadnlY", "grade": 0, "why": "Pipeline discussion unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec012-c3-006", "video_id": "JaW0kBhAFh8", "grade": 0, "why": "Boot process unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "ml-lec010-c3-009", "video_id": "lIBPIhB02_8", "grade": 0, "why": "ML evaluation unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec013-c3-016", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Process table unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec033-c3-018", "video_id": "UczJ7misUEk", "grade": 0, "why": "Deadlock detection unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "dbms-lec038-c3-021", "video_id": "IQ01axFqz6U", "grade": 0, "why": "Database locking unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "os-lec031-c3-007", "video_id": "I-xQpuZ_UFM", "grade": 0, "why": "Producer‑consumer semaphores unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "ml-lec016-c3-005", "video_id": "40B8D9OWUf0", "grade": 0, "why": "Irrelevant to spinlock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "ml-lec021-c3-008", "video_id": "XkU09vE56Sg", "grade": 0, "why": "Irrelevant to spinlock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "cv-lec090-c3-015", "video_id": "jV1vlRxAXis", "grade": 0, "why": "Irrelevant to spinlock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n05", "segment_id": "ml-lec009-c3-041", "video_id": "y6SpA2Wuyt8", "grade": 0, "why": "Irrelevant to spinlock", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec039-c3-005", "video_id": "ozJ-Y91igqw", "grade": 2, "why": "Explains replacing return address with buffer address", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec005-c3-016", "video_id": "btkuAEbcQ80", "grade": 1, "why": "Describes overflow but not return address overwrite", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec009-c3-002", "video_id": "hhKRbc1QAjs", "grade": 0, "why": "Irrelevant to buffer overflow", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec044-c3-022", "video_id": "ylqyKTOckxk", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "dsa-lec015-c3-059", "video_id": "70Jeaq_3PLk", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec030-c3-041", "video_id": "x5SJwDk5Qwc", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec029-c3-005", "video_id": "_RJILvSGqYY", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "dbms-lec029-c3-020", "video_id": "VNTfgUGQHz4", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec035-c3-006", "video_id": "7qrFORWXkOQ", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "dbms-lec028-c3-022", "video_id": "3l-hYcZgNYI", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec013-c3-009", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Only stack basics, no overflow detail", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec008-c3-035", "video_id": "W_PpUENlxqM", "grade": 1, "why": "Mentions return address but not overflow", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "cn-lec060-c3-013", "video_id": "Mfwu4ZwAvos", "grade": 1, "why": "Lists buffer overflow as vulnerability only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "cn-lec025-c3-018", "video_id": "x7obJLN7FcQ", "grade": 0, "why": "Irrelevant socket programming", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec005-c3-005", "video_id": "btkuAEbcQ80", "grade": 2, "why": "Explains stack overflow overwriting return address", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "dbms-lec029-c3-015", "video_id": "VNTfgUGQHz4", "grade": 0, "why": "Unrelated hashing topic", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "os-lec009-c3-003", "video_id": "hhKRbc1QAjs", "grade": 0, "why": "Virtual address mapping unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec056-c3-019", "video_id": "p6jY3FIeK6k", "grade": 0, "why": "Pipeline hazards unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "cn-lec059-c3-023", "video_id": "P1uAtSaHfHU", "grade": 1, "why": "Mentions buffer overflow without mechanism", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "cn-lec017-c3-021", "video_id": "bKHRbqwkMkg", "grade": 0, "why": "Transport buffer unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n06", "segment_id": "coa-lec035-c3-004", "video_id": "7qrFORWXkOQ", "grade": 0, "why": "Discusses arithmetic overflow, not buffer overflow return address", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec035-c3-015", "video_id": "qkMk3k15PPA", "grade": 2, "why": "Explains thread vs process differences", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec036-c3-003", "video_id": "UKD0QC_nTkY", "grade": 1, "why": "Mentions thread vs process control blocks", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec014-c3-006", "video_id": "a2LQbb82EZM", "grade": 0, "why": "Only about process creation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec023-c3-003", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Discusses process types only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec020-c3-002", "video_id": "4hCih9eLc7M", "grade": 0, "why": "Focuses on process scheduling", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec015-c3-011", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "About wait system call", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec013-c3-014", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Process scheduling details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec024-c3-011", "video_id": "MkJfuI5_hjc", "grade": 0, "why": "Scheduling, no thread info", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "coa-lec045-c3-027", "video_id": "mHyJk3S0po4", "grade": 0, "why": "I/O interrupt discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec019-c3-007", "video_id": "TgIIOp3l1DQ", "grade": 0, "why": "Context switching processes only", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec035-c3-014", "video_id": "qkMk3k15PPA", "grade": 2, "why": "Explains process vs thread differences", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "cn-lec026-c3-029", "video_id": "JExfKvUgrtI", "grade": 0, "why": "About socket select, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec006-c3-009", "video_id": "pdmDeWCHaH0", "grade": 0, "why": "Discusses CPU cores and threading, not differences", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "coa-lec046-c3-007", "video_id": "MHt5XBZYrXM", "grade": 0, "why": "Interrupts and DMA, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec015-c3-007", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "Fork system call details, not process/thread contrast", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "ml-lec013-c3-049", "video_id": "KTzXVnRlnw4", "grade": 0, "why": "Machine learning feature selection, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec036-c3-007", "video_id": "UKD0QC_nTkY", "grade": 1, "why": "Mentions threads vs processes but no clear difference", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec020-c3-005", "video_id": "4hCih9eLc7M", "grade": 0, "why": "IO vs CPU bound processes, not thread contrast", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec013-c3-012", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Process states, no thread comparison", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec023-c3-004", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Process types, no thread discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "os-lec017-c3-014", "video_id": "1M5qXXlap0U", "grade": 0, "why": "Irrelevant to process vs thread", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "cn-lec057-c3-012", "video_id": "i6wlR8dmw1k", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "os_n07", "segment_id": "ml-lec007-c3-038", "video_id": "FuJVLsZYkuE", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec020-c3-036", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec019-c3-036", "video_id": "BtfXTpSH9b4", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec054-c3-008", "video_id": "btytfRFySg0", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec027-c3-035", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec017-c3-070", "video_id": "5KqcNYLrB6U", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec025-c3-006", "video_id": "nieg8XQQ7i0", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec055-c3-014", "video_id": "iBX_3wLreWc", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec053-c3-003", "video_id": "AhIzCq83c7Q", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec002-c3-059", "video_id": "5Toj_aTmjLE", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec014-c3-040", "video_id": "6ND38xGwjlE", "grade": 0, "why": "Irrelevant to Bitcoin PoW", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec006-c3-058", "video_id": "rYSJzArbzwc", "grade": 0, "why": "Irrelevant content about proofs", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec034-c3-067", "video_id": "Wko5VfHnFQo", "grade": 0, "why": "Irrelevant scheduling proof", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dl-lec071-c3-010", "video_id": "_GRvjpJVr5A", "grade": 0, "why": "Unrelated deep learning discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dl-lec045-c3-010", "video_id": "FsWX2c7Q6Qg", "grade": 0, "why": "Linear algebra basis talk", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "os-lec037-c3-010", "video_id": "8hkvMRGTzCM", "grade": 0, "why": "OS security mechanisms", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec025-c3-008", "video_id": "sqmwLSkxiN4", "grade": 0, "why": "Graph bipartiteness proof", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dbms-lec036-c3-012", "video_id": "p4bA-gM8ulQ", "grade": 0, "why": "Database transaction ACID", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec014-c3-006", "video_id": "Pzs15qv-xTk", "grade": 0, "why": "Merge sort analysis", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec033-c3-014", "video_id": "YERPkd8msNU", "grade": 0, "why": "Union‑find proof", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec027-c3-039", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "Articulation points algorithm", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec014-c3-013", "video_id": "6ND38xGwjlE", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dbms-lec038-c3-018", "video_id": "IQ01axFqz6U", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec020-c3-062", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec039-c3-026", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec018-c3-059", "video_id": "sMyX32TXrOI", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "dsa-lec028-c3-054", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_01", "segment_id": "daa-lec008-c3-009", "video_id": "xFRea6xyPgM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec023-c3-009", "video_id": "_9a95v2shgQ", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec020-c3-036", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "cn-lec027-c3-008", "video_id": "aP346youQOk", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec052-c3-006", "video_id": "yxHDqjT6OQw", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec026-c3-002", "video_id": "YbbGemzQ5ok", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec021-c3-002", "video_id": "0n4UtSm5HtE", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec037-c3-002", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec035-c3-082", "video_id": "HsrODlTYgrM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec036-c3-060", "video_id": "H2Oao3WPZRQ", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec038-c3-032", "video_id": "5WVWzsI7qA0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec039-c3-030", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec056-c3-007", "video_id": "OGsPQy-lM1w", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec005-c3-014", "video_id": "ICjrmRUb-Kk", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec039-c3-002", "video_id": "Awkkz8UytZE", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec006-c3-001", "video_id": "Q0pWMzPAdYM", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec020-c3-056", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec040-c3-013", "video_id": "Oe9bxU8lbxE", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec029-c3-004", "video_id": "-M6IzZMpm1Y", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec026-c3-015", "video_id": "YbbGemzQ5ok", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "dsa-lec024-c3-040", "video_id": "17XkfGAq-S4", "grade": 0, "why": "Irrelevant to Raft", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "daa-lec030-c3-005", "video_id": "b2-vAkasvD0", "grade": 0, "why": "Irrelevant content about graph algorithms", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_02", "segment_id": "cv-lec058-c3-025", "video_id": "NIHsmZXiFAE", "grade": 0, "why": "Unrelated computer vision discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec025-c3-008", "video_id": "7frdVKSgqek", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec034-c3-023", "video_id": "29ZGZ6l0kkg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec033-c3-024", "video_id": "y6Gj41xEQxM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec038-c3-015", "video_id": "IQ01axFqz6U", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec032-c3-019", "video_id": "08Y0eK3iPJo", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dsa-lec033-c3-004", "video_id": "YERPkd8msNU", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec022-c3-013", "video_id": "Q5jbdZtnOjg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec035-c3-019", "video_id": "_jou55svo1k", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec036-c3-012", "video_id": "p4bA-gM8ulQ", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec023-c3-028", "video_id": "Zz43we9bTOM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec031-c3-029", "video_id": "tbIIu0mnsBM", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dsa-lec039-c3-050", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "cn-lec018-c3-015", "video_id": "b-nCA0tZU-0", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec002-c3-009", "video_id": "AAKUqHBuzk4", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec001-c3-011", "video_id": "sEaYXwmsLw0", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec032-c3-018", "video_id": "08Y0eK3iPJo", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec036-c3-011", "video_id": "p4bA-gM8ulQ", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dsa-lec033-c3-022", "video_id": "YERPkd8msNU", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec021-c3-015", "video_id": "NfHGvgMi6rw", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec025-c3-016", "video_id": "7frdVKSgqek", "grade": 0, "why": "Irrelevant to CAP", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec034-c3-017", "video_id": "29ZGZ6l0kkg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dsa-lec017-c3-070", "video_id": "5KqcNYLrB6U", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec023-c3-026", "video_id": "Zz43we9bTOM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "ml-lec024-c3-039", "video_id": "gidJbK1gXmA", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "dbms-lec001-c3-014", "video_id": "sEaYXwmsLw0", "grade": 1, "why": "Mentions data availability in distributed DB", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "cn-lec009-c3-006", "video_id": "qZlMS4yJM-E", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "cv-lec031-c3-010", "video_id": "-143YMoLQcg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_03", "segment_id": "cn-lec042-c3-020", "video_id": "9HgkQN7u7-8", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec010-c3-002", "video_id": "GoI8xYCESiw", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec012-c3-042", "video_id": "sjVFxIJ92P0", "grade": 1, "why": "Mentions garbage collection concept", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec029-c3-024", "video_id": "ZJn-V8arxqA", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec028-c3-036", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "daa-lec035-c3-016", "video_id": "51pyj1NWEqI", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "daa-lec038-c3-028", "video_id": "esvCwpyPh90", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "coa-lec030-c3-038", "video_id": "x5SJwDk5Qwc", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec037-c3-038", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec039-c3-044", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec008-c3-010", "video_id": "kQKpJ4bD8TA", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec009-c3-002", "video_id": "hhKRbc1QAjs", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "daa-lec010-c3-002", "video_id": "3XCGzrCxVkw", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "coa-lec023-c3-013", "video_id": "wm-4EBApwco", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "coa-lec004-c3-003", "video_id": "v0X49QpMZFg", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec028-c3-038", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec027-c3-063", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec029-c3-002", "video_id": "ZJn-V8arxqA", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "daa-lec033-c3-004", "video_id": "ImSRt7LxQnY", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec015-c3-013", "video_id": "JOaBNuXgqqw", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "daa-lec035-c3-012", "video_id": "51pyj1NWEqI", "grade": 0, "why": "Irrelevant to GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "coa-lec030-c3-029", "video_id": "x5SJwDk5Qwc", "grade": 0, "why": "Discusses cache valid bits, not GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec023-c3-006", "video_id": "bsjOY7pjQII", "grade": 0, "why": "About OS scheduler, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec009-c3-014", "video_id": "hhKRbc1QAjs", "grade": 0, "why": "Virtual memory mapping, not GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec025-c3-003", "video_id": "fYv_sLu-1uE", "grade": 0, "why": "Inter‑process communication, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "coa-lec060-c3-016", "video_id": "tc1D_dLuOKc", "grade": 0, "why": "Superscalar pipelines, no GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "dsa-lec028-c3-003", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Binary heap algorithms, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "os-lec013-c3-004", "video_id": "g_kLI2pkNC4", "grade": 0, "why": "Process address space, not GC", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_04", "segment_id": "cn-lec010-c3-024", "video_id": "rNhTsdxHeXI", "grade": 0, "why": "Telnet protocol, irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec039-c3-044", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "cn-lec010-c3-014", "video_id": "rNhTsdxHeXI", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec020-c3-024", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec032-c3-026", "video_id": "U1TNSN2zG64", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec023-c3-072", "video_id": "35erxnqR-iA", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "daa-lec039-c3-006", "video_id": "Awkkz8UytZE", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "daa-lec022-c3-003", "video_id": "Ia6AgDENsf0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec029-c3-024", "video_id": "ZJn-V8arxqA", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec026-c3-004", "video_id": "VLbJb7U-2-I", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "coa-lec032-c3-026", "video_id": "qYlHPL_FFrg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "os-lec010-c3-002", "video_id": "GoI8xYCESiw", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "coa-lec032-c3-028", "video_id": "qYlHPL_FFrg", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "coa-lec023-c3-013", "video_id": "wm-4EBApwco", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "cv-lec009-c3-044", "video_id": "bMdo1JPEs2E", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "cn-lec046-c3-025", "video_id": "MsJU8gZbDfk", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "daa-lec017-c3-005", "video_id": "owtilSaeNT4", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec028-c3-055", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dbms-lec025-c3-021", "video_id": "7frdVKSgqek", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "daa-lec025-c3-005", "video_id": "nieg8XQQ7i0", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec008-c3-013", "video_id": "-4fH6uRskvU", "grade": 0, "why": "Irrelevant to React diffing", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dsa-lec027-c3-063", "video_id": "Qh8ykMXMZdk", "grade": 0, "why": "Irrelevant content about heaps", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "os-lec025-c3-003", "video_id": "fYv_sLu-1uE", "grade": 0, "why": "About OS processes, not React", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "os-lec009-c3-014", "video_id": "hhKRbc1QAjs", "grade": 0, "why": "Virtual memory explanation unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "coa-lec040-c3-010", "video_id": "HZXQUIadnlY", "grade": 0, "why": "Pipeline analogy, no React", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "dbms-lec008-c3-026", "video_id": "eEIRQT6b4bo", "grade": 0, "why": "Database relational algebra, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_05", "segment_id": "cn-lec010-c3-024", "video_id": "rNhTsdxHeXI", "grade": 0, "why": "Telnet protocol, not React", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec083-c3-002", "video_id": "ioe1eeEWU0I", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec081-c3-002", "video_id": "3F6KInYCJxI", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec079-c3-031", "video_id": "yBmtXtVya9A", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec080-c3-005", "video_id": "XO2GHDm-ZoI", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec084-c3-007", "video_id": "zA0U8C_q04M", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec054-c3-010", "video_id": "mNUAt7umSiw", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec082-c3-002", "video_id": "XZUGn36eAgA", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec085-c3-003", "video_id": "b0M0AzjpPqc", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec076-c3-006", "video_id": "74clhgHhR2M", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "ml-lec033-c3-023", "video_id": "pLPr4nJad4A", "grade": 0, "why": "Irrelevant to RLHF fine‑tuning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec079-c3-004", "video_id": "yBmtXtVya9A", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec061-c3-006", "video_id": "y_tQBokE94s", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec007-c3-006", "video_id": "H_ptjlq8pH0", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "cv-lec037-c3-051", "video_id": "bTqHcPrGiPY", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "cn-lec010-c3-004", "video_id": "rNhTsdxHeXI", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec069-c3-002", "video_id": "qfsacbIe9AI", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "cv-lec090-c3-013", "video_id": "jV1vlRxAXis", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "cv-lec087-c3-015", "video_id": "aEe3sxojlY4", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec081-c3-005", "video_id": "3F6KInYCJxI", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec083-c3-003", "video_id": "ioe1eeEWU0I", "grade": 0, "why": "Irrelevant to RLHF", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec080-c3-010", "video_id": "XO2GHDm-ZoI", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec062-c3-002", "video_id": "lg4OLAjxRcQ", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "dl-lec052-c3-038", "video_id": "wPz3MPl5jvY", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "ml-lec039-c3-070", "video_id": "nelJ3svz0_o", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "cv-lec039-c3-054", "video_id": "jobAJoQQXug", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "coa-lec008-c3-023", "video_id": "W_PpUENlxqM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_06", "segment_id": "ml-lec004-c3-005", "video_id": "nYCAH8b5AQ0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "daa-lec054-c3-004", "video_id": "btytfRFySg0", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec020-c3-020", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec037-c3-022", "video_id": "RTE1uMfWG1k", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec021-c3-005", "video_id": "AfnCJFfs9gg", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec003-c3-004", "video_id": "INP2KnKZ5Tc", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec036-c3-014", "video_id": "PHZstmK5V2E", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec006-c3-002", "video_id": "rYSJzArbzwc", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec025-c3-058", "video_id": "sqmwLSkxiN4", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dl-lec062-c3-011", "video_id": "lg4OLAjxRcQ", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec019-c3-036", "video_id": "BtfXTpSH9b4", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec005-c3-014", "video_id": "ICjrmRUb-Kk", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "os-lec020-c3-029", "video_id": "4hCih9eLc7M", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec039-c3-030", "video_id": "e3io__gCQt0", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec036-c3-010", "video_id": "PHZstmK5V2E", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "daa-lec042-c3-018", "video_id": "yhPjST1w0mk", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dl-lec051-c3-014", "video_id": "xV1Q3go0S1Y", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec037-c3-038", "video_id": "RTE1uMfWG1k", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec005-c3-035", "video_id": "ICjrmRUb-Kk", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec015-c3-045", "video_id": "70Jeaq_3PLk", "grade": 0, "why": "Irrelevant to Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec001-c3-045", "video_id": "SFcKedpnqwg", "grade": 0, "why": "Mentions primality, not Shor", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec020-c3-043", "video_id": "HctQvDtZW_Y", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "coa-lec061-c3-035", "video_id": "Mgnmm0M2ocw", "grade": 0, "why": "Irrelevant to Shor's algorithm", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "daa-lec056-c3-007", "video_id": "OGsPQy-lM1w", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "dsa-lec038-c3-012", "video_id": "5WVWzsI7qA0", "grade": 0, "why": "Irrelevant to Shor's algorithm", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_07", "segment_id": "os-lec023-c3-021", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Irrelevant to quantum factoring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec024-c3-002", "video_id": "MkJfuI5_hjc", "grade": 0, "why": "Irrelevant OS scheduler", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec020-c3-023", "video_id": "4hCih9eLc7M", "grade": 0, "why": "Irrelevant OS scheduler", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec023-c3-007", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Irrelevant OS scheduler", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec041-c3-022", "video_id": "S-mGaA-ZopM", "grade": 0, "why": "Irrelevant hardware pipeline", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dsa-lec035-c3-028", "video_id": "HsrODlTYgrM", "grade": 0, "why": "Irrelevant algorithm scheduling", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dsa-lec034-c3-039", "video_id": "Wko5VfHnFQo", "grade": 0, "why": "Irrelevant algorithm scheduling", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "daa-lec041-c3-010", "video_id": "z2OXv1qaSFE", "grade": 0, "why": "Irrelevant algorithm scheduling", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dbms-lec037-c3-023", "video_id": "14GE2Z21Xgs", "grade": 0, "why": "Irrelevant database schedule", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "daa-lec040-c3-023", "video_id": "Oe9bxU8lbxE", "grade": 0, "why": "Irrelevant interval scheduling", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec063-c3-007", "video_id": "caAVXVUlLBg", "grade": 0, "why": "Irrelevant hardware case study", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec020-c3-024", "video_id": "4hCih9eLc7M", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "daa-lec043-c3-006", "video_id": "EF953Vafi5c", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "daa-lec041-c3-005", "video_id": "z2OXv1qaSFE", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "ml-lec019-c3-018", "video_id": "5WCkrDI7VCs", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dsa-lec003-c3-060", "video_id": "INP2KnKZ5Tc", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec012-c3-027", "video_id": "pU83MBPZIBM", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec041-c3-001", "video_id": "S-mGaA-ZopM", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec023-c3-011", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dbms-lec037-c3-024", "video_id": "14GE2Z21Xgs", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "daa-lec041-c3-009", "video_id": "z2OXv1qaSFE", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "cn-lec036-c3-013", "video_id": "utvwelCCfas", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "dsa-lec035-c3-003", "video_id": "HsrODlTYgrM", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec060-c3-016", "video_id": "tc1D_dLuOKc", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec023-c3-009", "video_id": "bsjOY7pjQII", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "coa-lec040-c3-014", "video_id": "HZXQUIadnlY", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_08", "segment_id": "os-lec021-c3-009", "video_id": "fJEVP91dXaE", "grade": 0, "why": "Irrelevant to Kubernetes", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec014-c3-011", "video_id": "Pzs15qv-xTk", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dbms-lec033-c3-024", "video_id": "y6Gj41xEQxM", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec028-c3-060", "video_id": "wCTxZiYrxa0", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec016-c3-004", "video_id": "N8lzcGiQo9A", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec013-c3-007", "video_id": "2UP-XMgOyNw", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec021-c3-063", "video_id": "AfnCJFfs9gg", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec017-c3-006", "video_id": "owtilSaeNT4", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec033-c3-042", "video_id": "YERPkd8msNU", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec035-c3-002", "video_id": "51pyj1NWEqI", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dbms-lec040-c3-012", "video_id": "mxhNw8f0IaM", "grade": 0, "why": "Irrelevant to git", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec014-c3-003", "video_id": "Pzs15qv-xTk", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec021-c3-064", "video_id": "AfnCJFfs9gg", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec029-c3-007", "video_id": "ZJn-V8arxqA", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec017-c3-008", "video_id": "owtilSaeNT4", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dbms-lec029-c3-014", "video_id": "VNTfgUGQHz4", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec015-c3-002", "video_id": "RajaRfMJF4I", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "cv-lec043-c3-051", "video_id": "CTZDjzjAC5k", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "ml-lec043-c3-011", "video_id": "NCsHRMkDRE4", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec039-c3-018", "video_id": "Awkkz8UytZE", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec013-c3-009", "video_id": "2UP-XMgOyNw", "grade": 0, "why": "No git content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "daa-lec007-c3-016", "video_id": "msj_2TEzRP0", "grade": 0, "why": "Irrelevant content about algorithms", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dbms-lec034-c3-020", "video_id": "29ZGZ6l0kkg", "grade": 0, "why": "Irrelevant database join discussion", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec020-c3-036", "video_id": "WMCiRiZtXKk", "grade": 0, "why": "Irrelevant algorithm lecture", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_09", "segment_id": "dsa-lec009-c3-048", "video_id": "KUwAOa0xT60", "grade": 0, "why": "Irrelevant data structure talk", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec007-c3-013", "video_id": "YIHM38jv7-I", "grade": 0, "why": "Irrelevant to register allocation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "dsa-lec019-c3-060", "video_id": "BtfXTpSH9b4", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec061-c3-015", "video_id": "Mgnmm0M2ocw", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "daa-lec032-c3-007", "video_id": "5wA56Z0ngLU", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec005-c3-015", "video_id": "VPqRDpuzzwQ", "grade": 0, "why": "Mentions registers, not graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec037-c3-035", "video_id": "RTE1uMfWG1k", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec035-c3-017", "video_id": "7qrFORWXkOQ", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec021-c3-008", "video_id": "1sd-cbUZDwY", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "daa-lec018-c3-005", "video_id": "mi2Fd0W8TaM", "grade": 1, "why": "Discusses coloring abstractly", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec008-c3-019", "video_id": "W_PpUENlxqM", "grade": 0, "why": "Irrelevant", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec010-c3-015", "video_id": "s7NOzRsRbdc", "grade": 0, "why": "Only about loading constants", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec011-c3-011", "video_id": "SbuO9VxCzC4", "grade": 0, "why": "Register naming, not allocation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec007-c3-021", "video_id": "YIHM38jv7-I", "grade": 0, "why": "Instruction encoding bits", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec021-c3-009", "video_id": "1sd-cbUZDwY", "grade": 0, "why": "Hardware register bank description", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec017-c3-020", "video_id": "4c_TNY_JIW4", "grade": 0, "why": "PC increment, not allocation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "os-lec033-c3-005", "video_id": "UczJ7misUEk", "grade": 0, "why": "OS resource graph, unrelated", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec061-c3-033", "video_id": "Mgnmm0M2ocw", "grade": 0, "why": "Vector registers, not allocation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "daa-lec053-c3-002", "video_id": "AhIzCq83c7Q", "grade": 0, "why": "Bipartite matching, not compiler registers", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec007-c3-012", "video_id": "YIHM38jv7-I", "grade": 0, "why": "Instruction format example", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec021-c3-007", "video_id": "1sd-cbUZDwY", "grade": 0, "why": "Naive fetch approach, not graph colouring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec017-c3-012", "video_id": "4c_TNY_JIW4", "grade": 0, "why": "Irrelevant to graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec008-c3-017", "video_id": "W_PpUENlxqM", "grade": 0, "why": "Irrelevant to graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec061-c3-016", "video_id": "Mgnmm0M2ocw", "grade": 0, "why": "Irrelevant to graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "coa-lec057-c3-007", "video_id": "WMXpHDUYSWs", "grade": 0, "why": "Irrelevant to graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_10", "segment_id": "dbms-lec028-c3-006", "video_id": "3l-hYcZgNYI", "grade": 0, "why": "Irrelevant to graph coloring", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "coa-lec045-c3-025", "video_id": "mHyJk3S0po4", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec022-c3-024", "video_id": "8NxJGHXDOGc", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec055-c3-029", "video_id": "6SWBxiPeSqk", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "dsa-lec037-c3-046", "video_id": "koWCnj0i3U0", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "daa-lec037-c3-016", "video_id": "6UBDkbVhJck", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec040-c3-019", "video_id": "U7Stg2reaLg", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec019-c3-010", "video_id": "EqzDTO9tdqs", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "dsa-lec011-c3-031", "video_id": "tVZIB0dEs9w", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "dsa-lec010-c3-012", "video_id": "Is90CqhJXyo", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec051-c3-020", "video_id": "TrgZ7_L525w", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "dl-lec087-c3-003", "video_id": "yw8xwS15Pf4", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "daa-lec012-c3-009", "video_id": "_EV6xAXf5FA", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec022-c3-014", "video_id": "8NxJGHXDOGc", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "coa-lec041-c3-031", "video_id": "S-mGaA-ZopM", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "coa-lec040-c3-010", "video_id": "HZXQUIadnlY", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec016-c3-008", "video_id": "VUdfS70puWI", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "daa-lec037-c3-006", "video_id": "6UBDkbVhJck", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec038-c3-020", "video_id": "n9VmkVnc0rI", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec055-c3-025", "video_id": "6SWBxiPeSqk", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "os-lec016-c3-011", "video_id": "xRaApI85Zqo", "grade": 0, "why": "Irrelevant to GPS positioning", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec020-c3-022", "video_id": "5ex1s4lURto", "grade": 0, "why": "Irrelevant to GPS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec018-c3-006", "video_id": "b-nCA0tZU-0", "grade": 0, "why": "Irrelevant to GPS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec014-c3-014", "video_id": "c8Wv3b7f9XY", "grade": 0, "why": "Irrelevant to GPS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec020-c3-023", "video_id": "5ex1s4lURto", "grade": 0, "why": "Irrelevant to GPS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_11", "segment_id": "cn-lec004-c3-028", "video_id": "b6f9vh3cd6w", "grade": 0, "why": "Irrelevant to GPS", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec011-c3-026", "video_id": "YkE2ps9IcUQ", "grade": 0, "why": "Discusses OID, not OAuth/OpenID", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dbms-lec020-c3-027", "video_id": "jb-7jDate8w", "grade": 0, "why": "About JDBC/database connections", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec045-c3-012", "video_id": "l3E-C1j-SJg", "grade": 0, "why": "Describes OpenFlow networking", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec013-c3-007", "video_id": "fBPDLGwfSUM", "grade": 0, "why": "TCP connection establishment details", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec034-c3-017", "video_id": "TlB_ML2zAD8", "grade": 0, "why": "Leaky vs token bucket algorithms", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec009-c3-018", "video_id": "qZlMS4yJM-E", "grade": 0, "why": "HTTP methods explanation", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec046-c3-036", "video_id": "MsJU8gZbDfk", "grade": 0, "why": "Running OpenFlow demo script", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dbms-lec034-c3-023", "video_id": "29ZGZ6l0kkg", "grade": 0, "why": "Join algorithms in databases", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec024-c3-021", "video_id": "f1y25BfOH9I", "grade": 0, "why": "QUIC handshake, not auth protocols", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec048-c3-021", "video_id": "jMvA9mSIwtk", "grade": 0, "why": "Token ring networking concepts", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "daa-lec028-c3-011", "video_id": "rSEc5sIlwSA", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dl-lec051-c3-024", "video_id": "xV1Q3go0S1Y", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dbms-lec020-c3-006", "video_id": "jb-7jDate8w", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec018-c3-003", "video_id": "b-nCA0tZU-0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec019-c3-012", "video_id": "EqzDTO9tdqs", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec039-c3-005", "video_id": "yQBuCHG5co0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dbms-lec020-c3-026", "video_id": "jb-7jDate8w", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec045-c3-022", "video_id": "l3E-C1j-SJg", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec042-c3-024", "video_id": "9HgkQN7u7-8", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec013-c3-009", "video_id": "fBPDLGwfSUM", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "coa-lec044-c3-011", "video_id": "ylqyKTOckxk", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec014-c3-017", "video_id": "c8Wv3b7f9XY", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec009-c3-009", "video_id": "qZlMS4yJM-E", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dsa-lec022-c3-014", "video_id": "pcXxSM7caDI", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec018-c3-004", "video_id": "b-nCA0tZU-0", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec057-c3-012", "video_id": "i6wlR8dmw1k", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "cn-lec049-c3-019", "video_id": "WXiGbQa-5F4", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "oos_12", "segment_id": "dl-lec034-c3-047", "video_id": "sbvv-uQmwVY", "grade": 0, "why": "Irrelevant content", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dl_n05", "segment_id": "cv-lec024-c3-027", "video_id": "KQ3-ExkqPU8", "grade": 0, "why": "Irrelevant to hierarchical softmax", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
+{"qid": "dl_n05", "segment_id": "dl-lec093-c3-005", "video_id": "UukbB6q6CTo", "grade": 0, "why": "Irrelevant to hierarchical softmax", "judge": "openai/gpt-oss-120b", "prompt": "v1"}
